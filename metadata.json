@@ -1,0 +1,7 @@
+{
+  "name": "Sojourn - Effortless Trip Planner",
+  "description": "A calm, intelligent AI-powered travel assistant that creates personalized weekend itineraries in seconds based on your budget, style, and schedule.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
